@@ -20,7 +20,7 @@ skeptic = "0.13"
 
 [dev-dependencies]
 skeptic = "0.13"
-walkdir = "2.2.7"
+walkdir = "3.0.0"
 
 [package.metadata.release]
 dev-version-ext            = "pre"
